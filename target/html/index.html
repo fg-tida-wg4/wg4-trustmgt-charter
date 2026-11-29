@@ -1,1 +1,737 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="./">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta content="IE=9" http-equiv="X-UA-Compatible" />
+<link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html">
+        <link rel="prefetch" href="_static/TIDA_logo.png" as="image">
 
+    <!-- Generated with Sphinx 7.4.7 and Furo 2025.12.19 -->
+        <title>WG4 Charter</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=3ee1c6c6" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="_static/osia-furo.css?v=f3d9d553" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #ffffff;
+  --color-code-foreground: black;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar"> 
+<!-- <input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">  -->
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<!-- <label class="overlay toc-overlay" for="__toc"></label> -->
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <!-- <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label> -->
+    </div>
+    <div class="header-center">
+      <a href="#"><div class="brand">WG4 Charter</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <!-- <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>  -->
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="#">
+  <div class="sidebar-logo-container">
+    <img class="sidebar-logo" src="_static/TIDA_logo.png" alt="Logo"/>
+  </div>
+  
+  <span class="sidebar-brand-text">WG4 Charter</span>
+  
+</a><form class="sidebar-search-container" method="get" action="search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  
+</div>
+</div>
+
+
+
+        
+        <div id="osia-localtoc"  class="osia-sidebar-localtoc">
+          <div class="osia-sidebar-localtoc-tree">
+            <ul>
+<li><a class="reference internal" href="#">FG-TIDA WG4: Trust Management - Verifier/Relying Party Network Registries (trustmgt-registries)</a><ul>
+<li><a class="reference internal" href="#charter-information">Charter Information</a></li>
+<li><a class="reference internal" href="#group-information">1. Group Information</a></li>
+<li><a class="reference internal" href="#background-and-problem-statement">2. Background and Problem Statement</a></li>
+<li><a class="reference internal" href="#goals">3. Goals</a></li>
+<li><a class="reference internal" href="#scope-and-non-goals">4. Scope and Non-Goals</a><ul>
+<li><a class="reference internal" href="#in-scope">In Scope</a></li>
+<li><a class="reference internal" href="#out-of-scope-non-goals">Out of Scope / Non-Goals</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#programme-of-work-and-deliverables">5. Programme of Work and Deliverables</a></li>
+<li><a class="reference internal" href="#milestones">6. Milestones</a></li>
+<li><a class="reference internal" href="#coordination-dependencies-and-liaisons">7. Coordination, Dependencies and Liaisons</a></li>
+<li><a class="reference internal" href="#terminology">8. Terminology</a></li>
+<li><a class="reference internal" href="#use-cases">9. Use Cases</a></li>
+<li><a class="reference internal" href="#working-methods">10. Working Methods</a></li>
+<li><a class="reference internal" href="#security-and-privacy-considerations">11. Security and Privacy Considerations</a></li>
+<li><a class="reference internal" href="#success-criteria-and-conclusion">12. Success Criteria and Conclusion</a></li>
+<li><a class="reference internal" href="#revision-history">13. Revision History</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+        
+
+
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          
+
+<div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <!-- <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label> -->
+        </div>
+        <article role="main" id="furo-main-content">
+          <style>
+
+    .todo {
+        background-color: #f3f375;
+        font-style: italic;
+    }
+
+    .wy-table-responsive table td,
+    .wy-table-responsive table th {
+        white-space: normal !important;
+    }
+
+    .wy-table-responsive {
+        overflow: visible !important;
+    }
+
+    tr th.head {
+        background-color: #00A0DD;
+        color: white;
+    }
+
+    li p {
+        margin-top: 3px;
+    }
+
+    dl.py.function {
+        margin-top: 20px;
+    }
+
+    dl dd p {
+        margin: 0;
+    }
+
+    figcaption p {
+        text-align: center !important;
+    }
+
+</style><section id="fg-tida-wg4-trust-management-verifier-relying-party-network-registries-trustmgt-registries">
+<span id="wg-charter"></span><h1>FG-TIDA WG4: Trust Management - Verifier/Relying Party Network Registries (trustmgt-registries)<a class="headerlink" href="#fg-tida-wg4-trust-management-verifier-relying-party-network-registries-trustmgt-registries" title="Link to this heading">¶</a></h1>
+<section id="charter-information">
+<h2>Charter Information<a class="headerlink" href="#charter-information" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Charter version:</strong> v0.1</p></li>
+<li><p><strong>Date:</strong> 2026-11-10</p></li>
+<li><p><strong>Status:</strong> Draft / Under review by FG-TIDA</p></li>
+</ul>
+</section>
+<section id="group-information">
+<span id="id1"></span><h2>1. Group Information<a class="headerlink" href="#group-information" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 31.0%" />
+<col style="width: 69.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Field</p></th>
+<th class="head"><p>Content</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Working group name and acronym</strong></p></td>
+<td><p>Trust Management (<code class="docutils literal notranslate"><span class="pre">trustmgt-rp</span></code>) - Working Group 4</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>FG-TIDA theme(s) covered</strong></p></td>
+<td><p>Discovery and Cross-Border Trust (Primary), Runtime Enforcement (Control Plane), Dynamic Identity, Delegation (from Humans to Agents)</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Chair(s) / co-chairs</strong></p></td>
+<td><p>Decipher Identity (requested) / TIDA Trust Management representatives, Vertical Market Verifier representatives (please volunteer!)</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Editor(s) of the main deliverables (mirroring intended audience)</strong></p></td>
+<td><p>Trust Architect (Reader Registrar Operations), Policy Manager (Ecosystem/Network Conventions)</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Mailing list</strong></p></td>
+<td><p>Please create for WG4</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Repository and issue tracker</strong></p></td>
+<td><p><a class="reference external" href="https://github.com/fg-tida-wg4">WG4 organization</a>; proposed charter repository: <code class="docutils literal notranslate"><span class="pre">wg4-trustmgt-charter</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Charter status and version</strong></p></td>
+<td><p>Draft v0.1</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Backgrounder Documents: (links to be updated when contributed to TIDA github repository)</p>
+<ul class="simple">
+<li><p>Terminology: <a class="reference external" href="https://docs.google.com/document/d/1NE_dGQ-5iBBbAu7jJr9p_9M-w76rExpe/edit#heading=h.o62psr6yucfb">https://docs.google.com/document/d/1NE_dGQ-5iBBbAu7jJr9p_9M-w76rExpe/edit#heading=h.o62psr6yucfb</a></p></li>
+<li><p>Challenge: <a class="reference external" href="https://docs.google.com/document/d/1OPCxgF5ZsoJkk3bkBKchm2pby6CuCBac/edit">https://docs.google.com/document/d/1OPCxgF5ZsoJkk3bkBKchm2pby6CuCBac/edit</a></p></li>
+<li><p>Building &amp; Enforcing Conventions as Policy: <a class="reference external" href="https://docs.google.com/document/d/1NIIRz8avy1gJwrZbJ_IgmnJk9_ytQzeof1OJ7vW_qxU/edit?tab=t.0">https://docs.google.com/document/d/1NIIRz8avy1gJwrZbJ_IgmnJk9_ytQzeof1OJ7vW_qxU/edit?tab=t.0</a></p></li>
+<li><p>Examples of Government Accreditation of Verifier Networks serving vertical markets: <a class="reference external" href="https://www.gov.uk/government/collections/uk-digital-verification-services-trust-framework">https://www.gov.uk/government/collections/uk-digital-verification-services-trust-framework</a></p></li>
+</ul>
+</section>
+<section id="background-and-problem-statement">
+<span id="id2"></span><h2>2. Background and Problem Statement<a class="headerlink" href="#background-and-problem-statement" title="Link to this heading">¶</a></h2>
+<p>Digital identity systems are shifting from closed, regional, issuer-led models toward an open fabric of decentralized wallets, diverse credential issuers, and Verifier Networks that coordinate behavior around a vertical market. In this mix, <strong>Verifier Network Operators</strong> (see example Use Case, consider Payments networks, Telecom onboarding) lead across a vertical market use case with the policies for accepting Digital ID, the transparency that protects Users, and the Registrars that ensure against rogues while complying with regional consent &amp; purpose legislation.</p>
+<p>While significant international standardization has occurred around credential syntax (such as W3C Verifiable Credentials and ISO/IEC 18013-5 mdoc) and presentation protocols (such as ISO/IEC 18013-5/7 and OpenID for Verifiable Presentations), a critical architectural void remains on the relying party interface: the governance, registration, and runtime verification of policy within Verifier Networks. This void is also deterring adoption of Readers and insecurity about liability and insurance.</p>
+<p>Today, relying parties (verifiers) operate uncertified in-person readers that cannot cryptographically identify themselves to wallets during transactions. The absence of mutual Reader Authentication creates severe vulnerabilities:</p>
+<ol class="arabic simple">
+<li><p><strong>Rogue Readers and Exploitation:</strong> Rogue unauthorized readers can solicit sensitive identity data without proof of legitimate commercial standing or compliance with data protection laws.</p></li>
+<li><p><strong>Commercial Surveillance and Ad-Tech Tracking:</strong> In the absence of binding operational rules, market actors risk replicating web tracking mechanisms-such as tracking users across disparate locations, collecting unneeded personal identifiable information (PII), or fingerprinting government credentials into permanent tracking authenticators.</p></li>
+<li><p><strong>Overuse, Overask, and Frequent ID Checks:</strong> Without enforceable collection limitation rules, verifiers tend to over-collect data (such as requesting full dates of birth when an age assertion suffices) and store unencrypted transaction trails.</p></li>
+<li><p><strong>Bilateral Friction and Operational Scalability:</strong> Verifiers and wallet providers are forced into brittle, bilateral commercial contracts that prevent seamless cross-border acceptance and eliminate user choice in wallet applications.</p></li>
+<li><p><strong>Single Provider Risk</strong>: Phone platform developers already have scaled Developer Programs to include tools to create Relying Party Registrars at the risk of being in their walled gardens. This can help EU Governments become Verifier Registrars, but they need a policy deployment map. Others like Payment Network Operators do not know how to step into the game and activate their networks of Verifiers.</p></li>
+<li><p><strong>Regional Silos</strong>: As market needs for Trust Management arise in one region, they may be solved with custom or incompatible solutions that do not scale globally despite many global verticals.</p></li>
+</ol>
+<p>In high-assurance vertical markets-such as payment onboarding, global banking &amp; fintech, healthcare delivery, and regulated retail-verifiers operate across jurisdictional borders and require dependable risk mitigation before accepting digital credentials. To achieve this, Verifier Network Operators (VNOs) must organize member verifiers around binding Conventions (operational, privacy, and security mandates), select discoverable Trust Mechanisms, and deploy cryptographic Trust Elements (such as Reader ID Certificates and Trust Marks) through deputized Reader Registrars. This can activate insurance providers and cross-market certification schemes that mitigate risk globally.</p>
+<p>The International Telecommunication Union Focus Group on Trust and Identity for Humans and Agentic AI (FG-TIDA) and the TIDA.community platform provide a unique forum connecting global technologists, industry consortia, and global policy makers. This working group will bridge vertical market operational realities with international policy harmonization, establishing a structured pathway for Verifier Network Operations.</p>
+</section>
+<section id="goals">
+<span id="id3"></span><h2>3. Goals<a class="headerlink" href="#goals" title="Link to this heading">¶</a></h2>
+<p>The Working Group will:</p>
+<ol class="arabic simple">
+<li><p><strong>Publish the Verifier Network Operator Framework:</strong> Define the reference architectures, governance baselines, policy subsets, and operational lifecycles required for a Verifier Network Operator (VNO) to organize relying parties within specific vertical markets around binding, enforceable ecosystem Conventions. Use examples from member vertical markets for expertise.</p></li>
+<li><p><strong>Specify Reader Registrar Architecture and Trust Mechanism Integration:</strong> Standardize the operational profiles for deputized Reader Registrars that assess verifier compliance, issue cryptographic Reader ID Certificates, maintain revocation endpoints, and publish discoverable Reader Trust Lists (e.g., RICAL-style registries) functioning across credential formats.</p></li>
+<li><p><strong>Establish a Staged Deployment Pathway (Domestic to Cross-Border):</strong> Provide an operational blueprint that allows a VNO to deploy a Reader Registrar within a single domestic legal environment first, establishing legal and regulatory compliance, and then extend the model to federated, cross-border vertical networks through international policy harmonization.</p></li>
+<li><p><strong>Define Runtime Conformance and Trust Vector Enforcement:</strong> Consider and explain how digital wallets and reader devices execute mutual authentication and dynamic policy enforcement at transaction time across the critical trust vectors: <em>Ecosystem Trusts Reader</em>, <em>User Trusts Verifier</em>, and <em>Reader Trusts Wallet</em>. This WG must work directly with Wallet standards, certification bodies, and Wallet Providers as Policy Enforcement Points for the Ecosystems.</p></li>
+<li><p><strong>Inform Global Certification Schemes for Readers and Wallets:</strong> Establish normative evaluation criteria and testable profiles that inform independent third-party certification authorities (e.g., Kantara Initiative, ISO/IEC compliance bodies, and commercial test laboratories) regarding Reader Authentication conformance, data minimization, and triple-barrier receipt isolation.</p></li>
+<li><p><strong>Codify Credential Acceptance Selection Criteria:</strong> Define standard formats and procedures for VNOs to evaluate, ingest, and apply external issuer metadata to designate acceptable and unacceptable credentials for specific vertical market use cases without assuming issuer governance responsibilities. On top of this responsibility, VNOs must know how to add Verifier behavior and meaningful Policy to their set of operations so that Users trust participants in their operating space and vertical market (perhaps through Trust Marks or verifiable badges)</p></li>
+</ol>
+</section>
+<section id="scope-and-non-goals">
+<span id="id4"></span><h2>4. Scope and Non-Goals<a class="headerlink" href="#scope-and-non-goals" title="Link to this heading">¶</a></h2>
+<section id="in-scope">
+<h3>In Scope<a class="headerlink" href="#in-scope" title="Link to this heading">¶</a></h3>
+<p>The Working Group focuses exclusively on the governance, operational mechanisms, and deployment protocols governing Verifier Networks, Relying Parties, Reader Registries, and their transaction-time interaction with digital wallets:</p>
+<ul class="simple">
+<li><p><strong>Verifier Network Architecture and Lifecycle:</strong> Describing the roles, rights, and duties of the Verifier Network Builder, Verifier Network Operator (VNO), Member Verifiers, and Governance Councils within vertical markets to activate ecosystem building globally.</p></li>
+<li><p><strong>Convention Formulation across Trust Vectors:</strong> Defining the methodology for translating Tier 1 Operational Considerations (governance models, legal backing, sustainability) and Tier 2 Participant Considerations (social, business, operational, and legal values) into enforceable technical Conventions that satisfy participant Trust Vectors.</p></li>
+<li><p><strong>Reader Registrars and Registry Profiles:</strong></p>
+<ul>
+<li><p>Describe the onboarding, vetting, and compliance evaluation of relying parties.</p></li>
+<li><p>Generating and issuing cryptographic Trust Elements (Reader ID Root Certificates, Intermediate Certificates, and cryptographically verifiable Trust Marks).</p></li>
+<li><p>Publishing and distributing Reader Trust Lists (e.g., RICAL / Reader CA Trust Lists) and revocation endpoints.</p></li>
+</ul>
+</li>
+<li><p><strong>Staged Implementation Architecture:</strong></p>
+<ul>
+<li><p><em>Phase 1 (Single Legal Environment):</em> Operationalizing a Reader Registrar under a single national or state legal jurisdiction, establishing contract law enforceability, and aligning with local data privacy mandates.</p></li>
+<li><p><em>Phase 2 (Cross-Border / Multi-Jurisdictional):</em> Federating Reader Registries across national boundaries, defining cross-border dispute resolution hooks, and establishing multilateral recognition frameworks for vertical markets (e.g., global payment systems).</p></li>
+</ul>
+</li>
+<li><p><strong>Activate Runtime Reader Authentication and Consent:</strong></p>
+<ul>
+<li><p>Technical profiles for Reader presentation of Reader ID Certificates to Wallets (via ISO/IEC 18013-5 proximity engagements, ISO/IEC 18013-7 web engagements, and OpenID for Verifiable Presentations). Coordinate with OIDF HAIP.</p></li>
+<li><p>Wallet-side introspection of Reader ID Certificates against authorized Reader Trust Lists without requiring real-time external network call-backs.</p></li>
+<li><p>Rendering standardized Justification Labels to holders during consent flows.</p></li>
+</ul>
+</li>
+<li><p><strong>Privacy Safeguards and Data Minimization:</strong> Enforcing zero-knowledge proofs, selective disclosure, presentations anonymity, dynamic ephemeral identifier rotation (e.g., dynamic Mobile Security Objects), and triple-barrier receipt isolation within Verifier operations and across wallet architectures.</p></li>
+<li><p><strong>Acceptable Credential Ingestion Rules:</strong> Defining the programmatic schemas and policy rules by which a VNO consumes external trust lists and metadata from authorized Issuer Trust List Providers to mark specific credential types as acceptable or unacceptable for defined transaction risk tiers. Align with the Trust Registries Task Force investigating Issuer federations. Provide extensive feedback on the metadata describing the “value” of specific credentials to the Reader Registrar ecosystems that enables the creation of these Acceptable Credential Ingestion Rules.</p></li>
+<li><p><strong>Input to Global Certification Authorities:</strong> Developing testable requirements that feed into formal certification schemes for Reader hardware/software and Wallet application consent engines.</p></li>
+<li><p><strong>Input to Global Standardization Bodies/Organizations</strong>: Multiple protocols exist across</p></li>
+</ul>
+</section>
+<section id="out-of-scope-non-goals">
+<span id="id5"></span><h3>Out of Scope / Non-Goals<a class="headerlink" href="#out-of-scope-non-goals" title="Link to this heading">¶</a></h3>
+<p>To prevent scope creep, maintain organizational focus, and respect existing standards bodies, the Working Group strictly bounds its mandate:</p>
+<ul class="simple">
+<li><p><strong>Infringing on Issuer Trust List Providers:</strong> The Working Group will <strong>NOT</strong> define, operate, or publish Issuer Trust Lists, Verified Issuer Certificate Authority Lists (VICALs), ICAO Public Key Directories (PKD), or sovereign Master Lists. Trust over credential issuers remains strictly the domain of sovereign authorities, issuer associations, and designated Issuer Trust List Providers.</p></li>
+<li><p><strong>Issuer Governance and Lifecycle Management:</strong> The Working Group will <strong>NOT</strong> address credential issuance protocols, identity proofing standards (e.g., IAL1-3 definitions), credential revocation infrastructure (e.g., 18013-5 status lists), or statutory mandates placed on issuing authorities (e.g., DMVs, passport offices, or national civil registries).</p></li>
+<li><p><strong>Credential Value Mapping and Assurance Equivalency:</strong> The Working Group will <strong>NOT</strong> define cross-issuer attribute taxonomies, credential value-mapping frameworks, or general-purpose equivalency matrices between disparate national credentials.</p></li>
+<li><p><strong>External Metadata Generation:</strong> The Working Group’s scope regarding credentials is strictly confined to the <em>consumption</em> and <em>selection</em> of credentials by a VNO for vertical use cases based on external trust information provided by issuers. The WG does not define or alter the issuer’s source metadata.</p></li>
+<li><p><strong>Underlying Transport Protocols:</strong> The Working Group will <strong>NOT</strong> redefine base-level communication standards (such as NFC, Bluetooth Low Energy, QR codes, or HTTP REST APIs), but will profile existing ISO/IEC and OpenID Foundation standards.</p></li>
+</ul>
+</section>
+</section>
+<section id="programme-of-work-and-deliverables">
+<span id="id6"></span><h2>5. Programme of Work and Deliverables<a class="headerlink" href="#programme-of-work-and-deliverables" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 8.0%" />
+<col style="width: 27.0%" />
+<col style="width: 40.0%" />
+<col style="width: 25.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>#</p></th>
+<th class="head"><p>Deliverable</p></th>
+<th class="head"><p>Short Description</p></th>
+<th class="head"><p>Input Documents</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>D4.1</strong></p></td>
+<td><p><strong>Verifier Network Reference Architecture and Conventions Framework</strong></p></td>
+<td><p>Technical specification defining the operational model of a Verifier Network Operator (VNO), the formulation of binding Conventions across Tier 1 and Tier 2 considerations, and the enforcement of Trust Vectors (<em>Ecosystem Trusts Reader</em>, <em>User Trusts Verifier</em>, <em>Reader Trusts Wallet</em>).</p></td>
+<td><p>verifier-network-operator-use-case.md</p>
+<p><code class="docutils literal notranslate"><span class="pre">Trust</span> <span class="pre">Management:</span> <span class="pre">Defining</span> <span class="pre">the</span> <span class="pre">Challenge</span></code></p>
+<p><code class="docutils literal notranslate"><span class="pre">Trust</span> <span class="pre">Management:</span> <span class="pre">Developing</span> <span class="pre">Conventions</span> <span class="pre">Using</span> <span class="pre">Trust</span> <span class="pre">Vectors</span></code></p>
+</td>
+</tr>
+<tr class="row-odd"><td><p><strong>D4.2</strong></p></td>
+<td><p><strong>Reader Registrar Operational Specification: Staged Domestic to Cross-Border Deployment</strong></p></td>
+<td><p>Implementation profile detailing Reader Registrar architecture, Reader ID Certificate profiles, Reader Trust List (RICAL) publication, and the staged deployment roadmap: starting in a single legal jurisdiction and expanding to cross-border federated networks.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">Trust</span> <span class="pre">Management:</span> <span class="pre">Mechanisms</span> <span class="pre">to</span> <span class="pre">Promote</span> <span class="pre">&amp;</span> <span class="pre">Enforce</span> <span class="pre">Conventions</span></code></p>
+<p>SIDI-Hub White Papers</p>
+</td>
+</tr>
+<tr class="row-even"><td><p><strong>D4.3</strong></p></td>
+<td><p><strong>Global Reader and Wallet Certification Profile for Verifier Networks</strong></p></td>
+<td><p>{If Possible} Normative conformance and testing criteria for third-party evaluation of Reader Authentication, collection limitation enforcement, Justification Label rendering, and wallet triple-barrier receipt storage.</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">VDC</span> <span class="pre">Best</span> <span class="pre">Practices</span> <span class="pre">-</span> <span class="pre">v0.3</span></code></p>
+<p><code class="docutils literal notranslate"><span class="pre">Better</span> <span class="pre">Identity</span> <span class="pre">Coalition</span> <span class="pre">Code</span> <span class="pre">of</span> <span class="pre">Conduct</span></code></p>
+</td>
+</tr>
+<tr class="row-odd"><td><p><strong>D4.4</strong></p></td>
+<td><p><strong>Vertical Market Credential Selection and Filtering Guidelines</strong></p></td>
+<td><p>Operational guidelines for Verifier Network Operators to consume external Issuer Trust Lists and metadata, evaluate credential applicability, and publish vertical-market acceptance/rejection policies for relying parties.</p></td>
+<td><p>ISO/IEC 18013-5 / 18013-7</p>
+<p>AAMVA mDL Implementation Guidelines</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="milestones">
+<span id="id7"></span><h2>6. Milestones<a class="headerlink" href="#milestones" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 31.0%" />
+<col style="width: 69.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Estimated Target Date*</p></th>
+<th class="head"><p>Milestone</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Month 1 (2026-12)</strong></p></td>
+<td><p>WG4 Charter formally approved by FG-TIDA Plenary; call for contributors and editors issued.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Month 3 (2027-02)</strong></p></td>
+<td><p>First working draft of <strong>D4.1 (Verifier Network Architecture)</strong> and <strong>D4.2 (Reader Registrar Specification)</strong> uploaded to repository.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Month 5 (2027-04)</strong></p></td>
+<td><p>Interim review of Stage 1 (single-jurisdiction deployment profile) with national regulator liaisons; first draft of <strong>D4.3 (Certification Profile)</strong>.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Month 7 (2027-06)</strong></p></td>
+<td><p>First draft of <strong>D4.4 (Credential Selection Guidelines)</strong>; joint workshop with vertical market associations (Banking, Payments, Retail).</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Month 9 (2027-08)</strong></p></td>
+<td><p>Stable drafts of <strong>D4.1</strong>, <strong>D4.2</strong>, and <strong>D4.3</strong> frozen for broad public and liaison review.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Month 11 (2027-10)</strong></p></td>
+<td><p>Working Group agreement on all four deliverables; submission to FG-TIDA Plenary for formal adoption.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Month 12 (2027-12)</strong></p></td>
+<td><p>Submission of approved deliverables to ITU-T Study Group 17 (Security) for progression toward formal ITU-T Recommendations.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>*To be clarified as WG4 scales with members and determines the scope of its own course</p>
+</section>
+<section id="coordination-dependencies-and-liaisons">
+<span id="id8"></span><h2>7. Coordination, Dependencies and Liaisons<a class="headerlink" href="#coordination-dependencies-and-liaisons" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 31.0%" />
+<col style="width: 69.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Group / Organization</p></th>
+<th class="head"><p>Coordination or Dependency</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>ITU-T Study Group 17 (SG17)</strong></p></td>
+<td><p>Primary parent study group. WG4 will coordinate closely on security architecture, identity management (Question 10/17), and formal recommendation progression.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>FG-TIDA WG0 &amp; WG2</strong></p></td>
+<td><p>Harmonization with WG0 (Use Cases, Taxonomy, and Terminology) and WG2 (Identity, Behaviour and Enforcement for AI Agents) to ensure foundational alignment across FG-TIDA deliverables.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>European Union Government-led Reader Registries (27 Member States)</strong></p></td>
+<td><p>Enablement of Government-led Registries required by EUDI ARF and the implementing acts that set timelines for Regulated Use Cases.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>ISO/IEC JTC 1/SC 17 (Cards and Security Devices for Personal Identification)</strong></p></td>
+<td><p>Coordination regarding ISO/IEC 18013-5 (mDL proximity), 18013-7 (web engagement), and 23220 series (building blocks) to align Reader Authentication data elements and certificate profiles.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>OpenID Foundation (OIDF)</strong></p></td>
+<td><p>Coordination on OpenID for Verifiable Presentations (OID4VP), OpenID Federation, and digital credential protocols.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Kantara Initiative</strong></p></td>
+<td><p>Alignment with Kantara’s Privacy Enhancing Mobile Credentials (PEMC) program, Advanced Notice &amp; Consent Receipts (ANCR), and Trust Mark assessment frameworks.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Better Identity Coalition (BIC)</strong></p></td>
+<td><p>Integration of voluntary best practices, codes of conduct for relying parties, and collection limitation principles.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>United Nations &amp; Policy Bodies (via TIDA.community)</strong></p></td>
+<td><p>Engaging international policy makers, data protection commissioners, and UN trade bodies to align cross-border trust conventions with international human rights and digital sovereignty standards.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Vertical Market Consortia (EMVCo, W3C Web Payments, Global Banking Federations)</strong></p></td>
+<td><p>Ensuring VNO specifications meet high-throughput, low-latency, and cross-border settlement requirements.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Fido Alliance</strong></p></td>
+<td><p>Dovetail operational reference architectures and the needs of VNOs with any certification schemes for Wallets or Readers that Fido may develop.</p></td>
+</tr>
+<tr class="row-even"><td><p>Legal and Civil Society (Consumer Advocate) Groups</p></td>
+<td><p>Review of reference architectures to ensure that consumer concerns and protections can be built and enforced by VNOs when appropriate. Similar review for legal compliance (e.g., GDPR)</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="terminology">
+<span id="id9"></span><h2>8. Terminology<a class="headerlink" href="#terminology" title="Link to this heading">¶</a></h2>
+<p>The Working Group will strictly adhere to the standardized terminology established in the SIDI-Hub / TIDA Trust Management corpus. Key terms are defined as follows:</p>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 31.0%" />
+<col style="width: 69.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Term</p></th>
+<th class="head"><p>Meaning</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Verifier Network Operator (VNO)</strong></p></td>
+<td><p>The central orchestrating entity, consortium, or business league responsible for managing a network of relying parties within a vertical market, enforcing binding Conventions, and overseeing Reader Registrars.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Reader Registrar</strong></p></td>
+<td><p>A deputized or self-organized authority operating a Trust Mechanism to evaluate verifier compliance with Conventions, issue cryptographic Reader ID Certificates, and publish Reader Trust Lists.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Conventions</strong></p></td>
+<td><p>Specific, enforceable policies, rules, and guidelines derived from operational and participant considerations that govern how participants behave and utilize Trust Mechanisms.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Trust Vectors</strong></p></td>
+<td><p>The six directional trust relationships within digital credential transactions (<em>Issuer Trusts Wallet</em>, <em>Reader Trusts Wallet</em>, <em>User Trusts Verifier</em>, <em>Reader Trusts Issuer</em>, <em>Ecosystem Trusts Reader</em>, <em>User Trusts Wallet</em>). WG4 focuses specifically on the verifier-centric vectors.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Trust Mechanisms</strong></p></td>
+<td><p>Standardized technical tools and methods (such as Reader Trust Lists, OpenID Federation endpoints, and revocation registries) used to inspect participant conformity.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Trust Elements</strong></p></td>
+<td><p>The verifiable cryptographic artifacts (Reader ID Certificates, Trust Marks, Wallet Attestations, eSeals, and public keys) conveyed during interactions to demonstrate compliance.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Reader Authentication</strong></p></td>
+<td><p>The interactive, cryptographic process wherein a Reader presents a verified Reader ID Certificate to a User’s Wallet prior to requesting identity attributes.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Reader Certificate Authority List (RICAL)</strong></p></td>
+<td><p>A signed, discoverable trust list containing authorized Reader Root and Intermediate CA certificates distributed to wallets for local certificate validation.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Justification Labels</strong></p></td>
+<td><p>Standardized, human-readable labels presented in the wallet UI at request time that link specific requested attributes directly to legal, regulatory, or business risk justifications.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Triple-Barrier Isolation</strong></p></td>
+<td><p>A privacy architecture ensures wallet transaction receipts are encrypted locally under the user’s sole key, isolated from Issuer surveillance, Relying Party tracking, and OS platform access.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="use-cases">
+<span id="id10"></span><h2>9. Use Cases<a class="headerlink" href="#use-cases" title="Link to this heading">¶</a></h2>
+<p>The primary use case driving this Working Group is (will be) documented in the FG-TIDA repository as:</p>
+<ul class="simple">
+<li><p><strong>verifier-network-operator-use-case.md</strong> (<em>Verifier Network Operator - Building Conventions for Vertical Market Risk Mitigation</em>).</p></li>
+</ul>
+<p>This foundational use case details the step-by-step lifecycle of a Verifier Network Builder organizing telecom, banking, or payment relying parties to safely accept Verifiable Digital Credentials across domestic and international borders.</p>
+<p>In addition to this primary use case, WG4 may capture and profile representative vertical scenarios, including from the following list:</p>
+<ol class="arabic simple">
+<li><p><strong>Regulated Cross-Border Financial Services:</strong> Mutual onboarding of multi-jurisdictional financial verifiers accepting digital IDs under Anti-Money Laundering (AML) / Know-Your-Customer (KYC) rules without creating cross-border data leakage.</p></li>
+<li><p><strong>Age-Restricted E-Commerce and Proximity Retail:</strong> In-person and web-based age verification utilizing zero-knowledge selective disclosure, completely eliminating full date-of-birth collection.</p></li>
+<li><p><strong>Healthcare Delivery:</strong> Mobile contactless or remote enrollment enforcing strict data minimization and allowing derivation of a Healthcare ID used across a Restricted Healthcare Ecosystem. Potentially also the operation of Healthcare registrars within that Ecosystem.</p></li>
+<li><p><strong>Global Payments</strong>: The extension of payment networks handling card data for mixed-mode readers that handle Identity checks, Age checks, and consumer payment.</p></li>
+</ol>
+<p>All use cases developed within WG4 will be submitted to the FG-TIDA Terminology and Use Cases group in compliance with the ITU-T A.7 process.</p>
+</section>
+<section id="working-methods">
+<span id="id11"></span><h2>10. Working Methods<a class="headerlink" href="#working-methods" title="Link to this heading">¶</a></h2>
+<p>The Working Group will operate according to the following collaborative principles:</p>
+<ul class="simple">
+<li><p><strong>Open and Inclusive Collaboration:</strong> Participation is open to all ITU members, FG-TIDA participants, academia, civil society representatives, and invited experts, utilizing the TIDA community open infrastructure.</p></li>
+<li><p><strong>Meeting Cadence:</strong> The group will meet virtually on a bi-weekly basis, supplemented by face-to-face working sessions collocated with FG-TIDA plenary of FG meetings.</p></li>
+<li><p><strong>Repository-Driven Drafting:</strong> All specifications, drafts, and issue tracking will be conducted openly on GitHub within the FG-TIDA working group repository. Contributions and revisions follow standard open-source pull request workflows.</p></li>
+<li><p><strong>Consensus-Based Decision Making:</strong> Deliverables will be progressed through consensus as defined in ITU-T Recommendation A.7.</p></li>
+<li><p><strong>Staged Implementation Focus:</strong> Drafting will adhere strictly to a two-stage development paradigm, validating operational specifications against single-jurisdiction pilot implementations before generalizing to multi-jurisdictional cross-border federations.</p></li>
+</ul>
+</section>
+<section id="security-and-privacy-considerations">
+<span id="id12"></span><h2>11. Security and Privacy Considerations<a class="headerlink" href="#security-and-privacy-considerations" title="Link to this heading">¶</a></h2>
+<p>The technical output of WG4 places user privacy, human-centricity, and transaction security as non-negotiable architectural requirements:</p>
+<ul class="simple">
+<li><p><strong>Elimination of Surveillance Capitalism:</strong> Specifications will strictly prohibit relying parties from utilizing digital credentials, attribute presentation sessions, or transaction receipts for corporate surveillance, behavioral tracking, or targeted advertising.</p></li>
+<li><p><strong>Enforced Data Minimization:</strong> Reader specifications will mandate selective disclosure and zero-knowledge proofs (e.g., age thresholds over full birthdates) whenever supported by the underlying credential data model.</p></li>
+<li><p><strong>Mitigating “Identity-on-Demand”:</strong> Guidelines will require verifiers to establish explicit, documented risk justifications for requesting identity attributes, actively preventing the normalization of routine identity checks for low-risk online browsing.</p></li>
+<li><p><strong>Cryptographic Reader Integrity and Rapid Delisting:</strong> Specifications for Reader Registrars will mandate rapid revocation and delisting mechanisms capable of propagating revoked Reader ID Certificates across distributed Reader Trust Lists within fifteen minutes of confirmed compromise or convention breach.</p></li>
+<li><p><strong>Triple-Barrier Receipt Isolation:</strong> WG4 will profile wallet-reader interaction requirements ensuring that post-transaction receipts are processed internally within user-controlled encrypted storage, fully isolated from issuer “phone-home” tracking, relying party re-identification, and operating system platform exploitation.</p></li>
+</ul>
+</section>
+<section id="success-criteria-and-conclusion">
+<span id="id13"></span><h2>12. Success Criteria and Conclusion<a class="headerlink" href="#success-criteria-and-conclusion" title="Link to this heading">¶</a></h2>
+<p>The Working Group will have completed its chartered mandate when:</p>
+<ol class="arabic simple">
+<li><p>Deliverables <strong>D4.1</strong>, <strong>D4.2</strong>, <strong>D4.3</strong>, and <strong>D4.4</strong> achieve formal consensus within WG4 and are adopted by the FG-TIDA Plenary.</p></li>
+<li><p>At least one production or pilot reference implementation demonstrates the end-to-end operation of a Reader Registrar in a single domestic jurisdiction, validating the issuance and wallet-side verification of Reader ID Certificates.</p></li>
+<li><p>A formal transition plan is executed transferring the approved deliverables to <strong>ITU-T Study Group 17</strong> for formal standardization as ITU-T Recommendations.</p></li>
+<li><p>Global certification authorities (such as Kantara Initiative and recognized testing laboratories) officially acknowledge and adopt the conformance criteria defined in Deliverable D4.3.</p></li>
+</ol>
+<p>Following completion of these deliverables, WG4 will conclude its focus group activities or transition into a permanent Question rapporteur group under ITU-T SG17.</p>
+</section>
+<section id="revision-history">
+<span id="id14"></span><h2>13. Revision History<a class="headerlink" href="#revision-history" title="Link to this heading">¶</a></h2>
+<p>Proposed by: <a class="reference external" href="https://github.com/adk-decipher-id">https://github.com/adk-decipher-id</a></p>
+<div class="table-wrapper colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 17.0%" />
+<col style="width: 21.0%" />
+<col style="width: 62.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Version</p></th>
+<th class="head"><p>Date</p></th>
+<th class="head"><p>Change</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>0.1</strong></p></td>
+<td><p>2026-11-10</p></td>
+<td><p>Initial Working Group 4 Charter draft prepared for FG-TIDA consideration, based on verifier-network-operator-use-case.md and the SIDI-Hub / TIDA Trust Management corpus.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          
+          
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2026, FG-TIDA
+            </div>
+            Made with &#10084;&#65039; using
+            <a href="https://github.com/debora-com/CUTEspecs">CUTEspec</a> &middot;
+            built on <a href="https://www.sphinx-doc.org/">Sphinx</a> and
+            <a href="https://github.com/pradyunsg/furo">Furo</a><div class="last-updated">
+              Last updated on Nov 29, 2026</div>
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+
+  </div>
+</div><script src="_static/documentation_options.js?v=2709fde1"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/osia-sidebar.js?v=0bbe66b3"></script>
+    </body>
+</html>
